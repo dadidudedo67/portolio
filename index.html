@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Idoo — Web Designer</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BACKGROUND STARFIELD / PARTICLE -->
+  <canvas id="starfield-bg" class="starfield-canvas" aria-hidden="true"></canvas>
+
+  <!-- PRELOADER -->
+  <div class="loader">
+    <div class="loader-content">
+      <h1 class="counter">0%</h1>
+      <div class="progress-track">
+        <div class="progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR PILL CAPSULE -->
+  <nav class="navbar">
+    <div class="nav-pill">
+      <a href="#home" class="brand-logo" aria-label="Idoo Home">
+        <span class="brand-bracket">&lt;</span><span class="brand-accent">Ido</span><span class="brand-white">o</span><span class="brand-bracket">&gt;</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="active is-active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#service">Dream Travel</a></li>
+        <li><a href="#project">Project</a></li>
+        <li><a href="#skill">Skill</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-socials" aria-label="Sosial Media">
+        <!-- TIKTOK (@ido979) -->
+        <a href="https://www.tiktok.com/@ido979" target="_blank" rel="noopener noreferrer" aria-label="TikTok @ido979">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+          </svg>
+        </a>
+
+        <!-- INSTAGRAM (@idhokml) -->
+        <a href="https://www.instagram.com/idhokml/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @idhokml">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="hero">
+
+    <video class="bg-video" autoplay loop muted playsinline
+      poster="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=1920&auto=format&fit=crop">
+      <source src="bg-hero.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <p class="subtitle">PORTFOLIO</p>
+
+      <h1 class="title">
+        <span class="section-typed" data-texts='["Halo nama saya Idoo", "Web Designer", "Creative Developer"]' data-accent="Idoo"></span><span class="cursor">|</span>
+      </h1>
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about-section">
+
+    <div class="container about-layout">
+
+      <!-- KOLOM KIRI -->
+      <div class="about-left">
+
+        <!-- JUDUL EFEK KETIK-KETIK -->
+        <div class="intro-block">
+          <h2 class="about-name section-heading">
+            <span class="section-typed" data-texts='["Data Diri", "About Me"]' data-accent="Diri"></span><span class="cursor">|</span>
+          </h2>
+
+          <a href="#contact" class="btn-primary">
+            Hubungi Saya
+          </a>
+        </div>
+
+        <!-- DATA DIRI (TANPA JUDUL, FOKUS TEKS PENJELASAN) -->
+        <div class="data-card">
+          <p>
+            Saya adalah Idoo, seorang Web Designer yang berfokus merancang antarmuka modern, tata letak responsif, dan pengalaman visual interaktif yang bersih, jelas, serta nyaman digunakan di berbagai perangkat. Saya senang menggabungkan tipografi yang tegas, komposisi warna gelap yang kontras, serta animasi gerak halus agar setiap halaman web terasa hidup, mudah dipahami, dan memberikan kesan profesional sejak detik pertama dibuka.
+          </p>
+        </div>
+
+        <!-- MUSIK FAVORIT -->
+        <div class="music-grid">
+
+          <div class="music-card">
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/1fDFHXcykq4iw8Gg7s5hG9?utm_source=generator&si=377aa4378a704473" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+          </div>
+
+          <div class="music-card">
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4oVdhvxZrKQTM9ZsUIZa3S?utm_source=generator&si=c1d9a4bcafd048f7" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- KOLOM KANAN -->
+      <div class="about-right">
+
+        <div class="main-center-box">
+          <img src="img/foto-utama.jpeg" alt="Foto Idoo" class="default-photo">
+          <img src="img/pidermen.jpeg" alt="Foto Spider-Man" class="hover-photo">
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- DREAM TRAVEL — JAPAN (3D FANNED PHOTO STACK) -->
+  <section id="service" class="section dream-travel-section">
+
+    <div class="container">
+
+      <div class="section-top-bar">
+        <div>
+          <span class="travel-kicker">DREAM TRAVEL</span>
+          <h2 class="section-heading travel-main-title">
+            <span class="section-typed" data-texts='["Japan", "Dream Travel"]' data-accent="Japan"></span><span class="cursor">|</span>
+          </h2>
+          <p class="section-desc">
+            Catatan perjalanan impian ke Jepang—dari sudut kota malam hingga lanskap klasik yang menenangkan.
+          </p>
+        </div>
+        <p class="travel-hint">Scroll / geser untuk menyusuri lorong foto • Klik foto depan untuk memperbesar</p>
+      </div>
+
+      <div class="travel-stage" id="travel-stage">
+        <div class="travel-editorial">
+          <span class="travel-tag" id="travel-region">TOKYO</span>
+          <h3 class="travel-spot-title" id="travel-spot-title">Japan</h3>
+          <p class="travel-spot-caption" id="travel-spot-caption">
+            Suasana malam dan sudut kota Jepang yang ingin dikunjungi.
+          </p>
+          <div class="travel-controls">
+            <button type="button" class="travel-nav-btn" id="travel-prev" aria-label="Foto sebelumnya">←</button>
+            <span class="travel-counter" id="travel-counter">01 / 06</span>
+            <button type="button" class="travel-nav-btn" id="travel-next" aria-label="Foto berikutnya">→</button>
+          </div>
+        </div>
+
+        <div class="travel-deck" id="travel-deck">
+          <!-- Kartu foto Jepang di-generate dari script.js -->
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PROJECT (3D SPIRAL) -->
+  <section id="project" class="section dark-alt project-section">
+
+    <div class="container">
+
+      <div class="section-top-bar">
+        <div>
+          <h2 class="section-heading">
+            <span class="section-typed" data-texts='["Project", "Proyek Pilihan"]' data-accent="Pilihan"></span><span class="cursor">|</span>
+          </h2>
+          <p class="section-desc">
+            Kumpulan proyek desain dan pengembangan web pilihan yang ditampilkan dalam ruang spiral 3D interaktif.
+          </p>
+        </div>
+        <p class="project-hint">Geser / Scroll pada area spiral, klik kartu depan untuk membuka situs</p>
+      </div>
+
+      <div class="spiral-stage" id="spiral-stage">
+        <div class="sp-me">
+          <span class="sp-bot" aria-hidden="true"></span>
+          <div>hi, i’m idoo ✦<small>creative developer</small></div>
+        </div>
+
+        <div class="sp-modes" role="group" aria-label="Mode tampilan">
+          <button type="button" class="on" data-mode="spiral">spiral</button>
+          <button type="button" data-mode="list">list</button>
+        </div>
+
+        <div class="spiral-world" id="spiral-world">
+          <!-- Kartu di-generate otomatis dari script.js -->
+        </div>
+
+        <div class="sp-list" id="sp-list"></div>
+
+        <a href="#" target="_blank" rel="noopener noreferrer" class="project-pill" id="project-pill">
+          <img src="" alt="" id="pill-thumb">
+          <span id="pill-title">kuliner jepang</span>
+          <span class="pill-arrow">↗</span>
+        </a>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SKILL (3D ORBIT + DETAIL PANEL) -->
+  <section id="skill" class="section skill-section">
+
+    <div class="container">
+
+      <div class="section-top-bar">
+        <div>
+          <h2 class="section-heading">
+            <span class="section-typed" data-texts='["Skill", "Technical Skills"]' data-accent="Skills"></span><span class="cursor">|</span>
+          </h2>
+          <p class="section-desc">
+            Teknologi, bahasa pemrograman, dan tools desain yang digunakan untuk membangun antarmuka web modern dan interaktif.
+          </p>
+        </div>
+        <p class="skill-hint">Klik kiri lalu geser untuk memutar • Klik skill untuk melihat penjelasan</p>
+      </div>
+
+      <div class="orbit-stage" id="orbit-stage">
+        <div class="orbit-ring"></div>
+        <div class="orbit-center">
+          <span>Tech Stack</span>
+        </div>
+        <div class="orbit-world" id="orbit-world">
+          <!-- Skill di-generate otomatis dari script.js -->
+        </div>
+
+        <!-- PANEL PENJELASAN (TIDAK MENUTUPI FULL) -->
+        <div class="skill-detail-modal" id="skill-detail-modal" aria-hidden="true">
+          <div class="skill-detail-card">
+            <button type="button" class="skill-close-btn" id="skill-close-btn" aria-label="Tutup">×</button>
+            <div class="skill-detail-top">
+              <span class="skill-badge" id="skill-detail-badge">HTML</span>
+              <span class="skill-category" id="skill-detail-category">Markup & Struktur</span>
+            </div>
+            <h3 id="skill-detail-title">HTML</h3>
+            <p id="skill-detail-desc"></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT (GET IN TOUCH + WHATSAPP FORM) -->
+  <footer id="contact" class="footer contact-section">
+
+    <div class="container">
+
+      <span class="contact-kicker">CONTACT</span>
+      <h2 class="contact-main-title">
+        <span class="section-typed" data-texts='["Get In Touch", "Contact Idoo"]' data-accent="Touch"></span><span class="cursor">|</span>
+      </h2>
+
+      <div class="contact-grid">
+
+        <!-- KIRI: INFO KONTAK -->
+        <div class="contact-left">
+          <p class="contact-lead">
+            Have a project in mind or just want to say hi? I'd love to hear from you!
+          </p>
+
+          <div class="contact-item">
+            <div class="contact-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">EMAIL</span>
+              <a href="mailto:sekolahtmmridho@maail.com" class="contact-value">sekolahtmmridho@maail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">WHATSAPP</span>
+              <a href="https://wa.me/6288905682258" target="_blank" rel="noopener noreferrer" class="contact-value">+62 889-0568-2258</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">LOCATION</span>
+              <strong class="contact-value">West Java, Indonesia</strong>
+              <span class="contact-sub">Available for Remote &amp; Freelance Worldwide</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- GARIS PEMBATAS TENGAH -->
+        <div class="contact-divider" aria-hidden="true"></div>
+
+        <!-- KANAN: FORM KIRIM KE WHATSAPP -->
+        <form id="wa-contact-form" class="contact-form">
+          <input type="text" id="wa-name" placeholder="Your Name" required>
+          <input type="email" id="wa-email" placeholder="Your Email (optional)">
+          <input type="text" id="wa-subject" placeholder="Subject">
+          <textarea id="wa-message" rows="4" placeholder="Your Message" required></textarea>
+
+          <button type="submit" class="wa-submit-btn">
+            Send Message via WhatsApp
+          </button>
+        </form>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
